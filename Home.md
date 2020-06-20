@@ -1,2 +1,4 @@
-Welcome to the arisa-kt wiki!
+Welcome to the arisa-kt documentation!
 
+[Commands](Commands)  
+[Modules](Modules)
