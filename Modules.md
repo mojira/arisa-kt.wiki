@@ -1,4 +1,4 @@
-Last updated to [496833f8251ab4913fe4a79feb7eae3f8fab9b70](https://github.com/mojira/arisa-kt/commit/496833f8251ab4913fe4a79feb7eae3f8fab9b70).
+Last updated for pull request [#374](https://github.com/mojira/arisa-kt/pull/374).
 
 - [Attachment](#attachment)
     - [Checks](#checks)
@@ -23,37 +23,39 @@ Last updated to [496833f8251ab4913fe4a79feb7eae3f8fab9b70](https://github.com/mo
     - [Checks](#checks-9)
 - [Language](#language)
     - [Checks](#checks-10)
-- [Piracy](#piracy)
+- [MissingCrash](#missingcrash)
     - [Checks](#checks-11)
-- [Privacy](#privacy)
+- [Piracy](#piracy)
     - [Checks](#checks-12)
+- [Privacy](#privacy)
+    - [Checks](#checks-13)
         - [For Setting Tickets to Private](#for-setting-tickets-to-private)
         - [For Restricting Comments to `staff`](#for-restricting-comments-to-staff)
 - [RemoveIdenticalLink](#removeidenticallink)
-    - [Checks](#checks-13)
-- [RemoveNonStaffMeqs](#removenonstaffmeqs)
     - [Checks](#checks-14)
-- [RemoveTriagedMeqs](#removetriagedmeqs)
+- [RemoveNonStaffMeqs](#removenonstaffmeqs)
     - [Checks](#checks-15)
-- [ReopenAwaiting](#reopenawaiting)
+- [RemoveTriagedMeqs](#removetriagedmeqs)
     - [Checks](#checks-16)
-- [ReplaceText](#replacetext)
+- [ReopenAwaiting](#reopenawaiting)
     - [Checks](#checks-17)
+- [ReplaceText](#replacetext)
+    - [Checks](#checks-18)
         - [For Description](#for-description)
         - [For Comments](#for-comments)
 - [ResolveTrash](#resolvetrash)
-    - [Checks](#checks-18)
-- [Module name](#module-name)
     - [Checks](#checks-19)
-- [TransferLinks](#transferlinks)
+- [RevokeConfirmation](#revokeconfirmation)
     - [Checks](#checks-20)
+- [TransferLinks](#transferlinks)
+    - [Checks](#checks-21)
         - [For Removing Links from Children](#for-removing-links-from-children)
         - [For Adding Links to Parents](#for-adding-links-to-parents)
 - [TransferVersions](#transferversions)
-    - [Checks](#checks-21)
+    - [Checks](#checks-22)
 - [UpdateLinked](#updatelinked)
     - [Triggered](#triggered-1)
-    - [Checks](#checks-22)
+    - [Checks](#checks-23)
 
 ## Attachment
 | Entry | Value                                                                                                                     |
@@ -219,6 +221,21 @@ Resolves tickets that are not in English as `Invalid`.
 - The detected language is not listed in the `allowedLanguages` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json)
   with a percentage greater than `0.7`.
 
+## MissingCrash
+| Entry | Value                                                                                                                   |
+| ----- | ----------------------------------------------------------------------------------------------------------------------- |
+| Name  | `MissingCrash`                                                                                                                      |
+| Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/MissingCrashModule.kt) |
+
+Resolves the ticket as `Awaiting Response` when it mentions `crash` but doesn't contain any crash reports.
+
+### Checks
+- The `Confirmation Status` field is `Unconfirmed`.
+- The `Status` is `Open`.
+- The `Mojang Priority` field is `null`.
+- The description contains the word `crash`.
+- There are no valid crash reports in attachments or the description.
+
 ## Piracy
 | Entry | Value                                                                                                                 |
 | ----- | --------------------------------------------------------------------------------------------------------------------- |
@@ -334,7 +351,7 @@ Resolves trashed tickets as `Invalid`.
 ### Checks
 - The ticket is in `TRASH` project.
 
-## Module name
+## RevokeConfirmation
 | Entry | Value                                                                                                                             |
 | ----- | --------------------------------------------------------------------------------------------------------------------------------- |
 | Name  | `RevokeConfirmation`                                                                                                                                |
@@ -391,4 +408,4 @@ This module is triggered after the tickets are updated for `updateIntervalHours`
 ### Checks
 - The amount of duplicates calculated from the change log is not the same as the value of the `Linked` field.
 - There are link changes after the `Linked` field was last updated.
-- The first link changes after the `Linked` field was last updated is not within `updateIntervalHours` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- The first link change after the `Linked` field was last updated is not within `updateIntervalHours` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
