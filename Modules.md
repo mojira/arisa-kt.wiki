@@ -1,4 +1,4 @@
-Last updated for pull request [#374](https://github.com/mojira/arisa-kt/pull/374).
+Last updated for pull request [#382](https://github.com/mojira/arisa-kt/pull/382).
 
 - [Attachment](#attachment)
     - [Checks](#checks)
@@ -102,12 +102,11 @@ Executes [commands](Commands.md).
 | Name  | `ConfirmParent`                                                                                                              |
 | Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/ConfirmParentModule.kt) |
 
-Sets `Confirmation Status` to `Community Consensus` when the `Linked` field, which is updated by the [UpdateLinked](#UpdateLinked)
-module to indicate the ticket's duplicate amount, is greater than the threshold.
+Sets `Confirmation Status` to `Community Consensus` when the amount of duplicated tickets is greater than the threshold.
 
 ### Checks
-- The `Linked` field is greater than the `linkedThreshold` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
 - The `Confirmation Status` field is listed in the `confirmationStatusWhitelist` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- The amount of duplicated tickets that have unique reporters is greater than the `linkedThreshold` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
 
 ## Crash
 | Entry | Value                                                                                                                |

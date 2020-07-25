@@ -1,4 +1,4 @@
-Last updated for pull request [#374](https://github.com/mojira/arisa-kt/pull/374).
+Last updated for pull request [#382](https://github.com/mojira/arisa-kt/pull/382).
 
 - [ARISA_FIXED](#arisa_fixed)
 - [ARISA_ADD_VERSION](#arisa_add_version)
