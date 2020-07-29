@@ -21,3 +21,5 @@ Last updated for pull request [#393](https://github.com/mojira/arisa-kt/pull/393
 | ----------- | ----------------------------------------------- |
 | Syntax      | `ARISA_PURGE_ATTACHMENT <start ID> [<stop ID>]` |
 | Permissions | Mod+                                            |
+
+Note: the ID of an attachment can be found in the change log where the attachment was added in the square brackets after the name of the attachment.
