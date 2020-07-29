@@ -1,4 +1,4 @@
-Last updated for pull request [#382](https://github.com/mojira/arisa-kt/pull/382).
+Last updated for pull request [#391](https://github.com/mojira/arisa-kt/pull/391).
 
 - [Attachment](#attachment)
     - [Checks](#checks)
@@ -139,9 +139,9 @@ This module is triggered after the tickets are updated for `commentDelayMinutes`
 ### Checks
 - A duplicate link was created in `commentDelayMinutes` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json)
   before last run.
-- The ticket has parents.
-- None of the parents are mentioned in any public comments.
-- Adds the comment corresponding to the parents' resolutions/keys according to all the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- None of the duplicate links that were added to this ticket have been mentioned in any public comments.
+- The ticket currently has parents.
+- Adds the comment corresponding to the parents' security levels/resolutions/keys according to all the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
 
 ## EmptyModule
 | Entry | Value                                                                                                                |
