@@ -1,4 +1,4 @@
-Last updated for pull request [#391](https://github.com/mojira/arisa-kt/pull/391).
+Last updated for pull request [#412](https://github.com/mojira/arisa-kt/pull/412).
 
 - [Attachment](#attachment)
     - [Checks](#checks)
@@ -333,10 +333,11 @@ Replaces ticket links with ticket keys.
 
 ### Checks
 #### For Description
+- The ticket was created after last run.
 - The description is not `null`.
 - The description has ticket URLs that don't have any query parameters nor display texts other than the ticket key.
 #### For Comments
-- The comment was updated after last run.
+- The comment was created after last run.
 - The comment has ticket URLs that don't have any query parameters nor display texts other than the ticket key.
 
 ## ResolveTrash
