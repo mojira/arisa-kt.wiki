@@ -1,8 +1,24 @@
-Last updated for pull request [#393](https://github.com/mojira/arisa-kt/pull/393).
+Last updated for pull request [#428](https://github.com/mojira/arisa-kt/pull/428).
 
+- [ARISA_ADD_LINKS](#arisa_add_links)
 - [ARISA_ADD_VERSION](#arisa_add_version)
 - [ARISA_FIXED](#arisa_fixed)
 - [ARISA_PURGE_ATTACHMENT](#arisa_purge_attachment)
+- [ARISA_REMOVE_LINKS](#)
+
+## ARISA_ADD_LINKS
+| Entry       | Value                                           |
+| ----------- | ----------------------------------------------- |
+| Syntax      | `ARISA_ADD_LINKS <link type> <list of tickets>` |
+| Permissions | Mod+                                            |
+
+Examples of types: "duplicated by", "is duplicated", "is duplicated by", "duplicated"
+
+List of tickets can contain commas
+
+List of tickets can consist of keys (MC-1) or links to tickets (https://bugs.mojang.com/browse/MC-1)
+
+Keys and type are case insensitive
 
 ## ARISA_ADD_VERSION
 | Entry       | Value                         |
@@ -23,3 +39,17 @@ Last updated for pull request [#393](https://github.com/mojira/arisa-kt/pull/393
 | Permissions | Mod+                                            |
 
 Note: the ID of an attachment can be found in the change log where the attachment was added in the square brackets after the name of the attachment.
+
+## ARISA_REMOVE_LINKS
+| Entry       | Value                                              |
+| ----------- | -------------------------------------------------- |
+| Syntax      | `ARISA_REMOVE_LINKS <link type> <list of tickets>` |
+| Permissions | Mod+                                               |
+
+Examples of types: "duplicated by", "is duplicated", "is duplicated by", "duplicated"
+
+List of tickets can contain commas
+
+List of tickets can consist of keys (MC-1) or links to tickets (https://bugs.mojang.com/browse/MC-1)
+
+Keys and type are case insensitive
