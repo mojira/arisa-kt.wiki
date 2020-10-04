@@ -1,10 +1,11 @@
-Last updated for pull request [#428](https://github.com/mojira/arisa-kt/pull/428).
+Last updated for pull request [#451](https://github.com/mojira/arisa-kt/pull/451).
 
 - [ARISA_ADD_LINKS](#arisa_add_links)
 - [ARISA_ADD_VERSION](#arisa_add_version)
 - [ARISA_FIXED](#arisa_fixed)
 - [ARISA_PURGE_ATTACHMENT](#arisa_purge_attachment)
-- [ARISA_REMOVE_LINKS](#)
+- [ARISA_REMOVE_COMMENTS](#arisa_remove_comments)
+- [ARISA_REMOVE_LINKS](#arisa_remove_links)
 
 ## ARISA_ADD_LINKS
 | Entry       | Value                                           |
@@ -39,6 +40,14 @@ Keys and type are case insensitive
 | Permissions | Mod+                                            |
 
 Note: the ID of an attachment can be found in the change log where the attachment was added in the square brackets after the name of the attachment.
+
+## ARISA_REMOVE_COMMENTS
+| Entry       | Value                    |
+| ----------- | ------------------------ |
+| Syntax      | `ARISA_FIXED <username>` |
+| Permissions | Mod+                     |
+
+Note: the comand is successful regardless of whether any comments by that user exist
 
 ## ARISA_REMOVE_LINKS
 | Entry       | Value                                              |
