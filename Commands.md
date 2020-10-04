@@ -47,7 +47,7 @@ Note: the ID of an attachment can be found in the change log where the attachmen
 | Syntax      | `ARISA_FIXED <username>` |
 | Permissions | Mod+                     |
 
-Note: the comand is successful regardless of whether any comments by that user exist
+Note: the command is successful regardless of whether any comments by that user exist
 
 ## ARISA_REMOVE_LINKS
 | Entry       | Value                                              |
