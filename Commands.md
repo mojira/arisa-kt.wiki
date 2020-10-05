@@ -15,7 +15,7 @@ Last updated for pull request [#451](https://github.com/mojira/arisa-kt/pull/451
 
 Examples of types: "duplicated by", "is duplicated", "is duplicated by", "duplicated"
 
-List of tickets can contain commas
+List of tickets can contain commas and line breaks
 
 List of tickets can consist of keys (MC-1) or links to tickets (https://bugs.mojang.com/browse/MC-1)
 
@@ -57,7 +57,7 @@ Note: the command is successful regardless of whether any comments by that user 
 
 Examples of types: "duplicated by", "is duplicated", "is duplicated by", "duplicated"
 
-List of tickets can contain commas
+List of tickets can contain commas and line breaks
 
 List of tickets can consist of keys (MC-1) or links to tickets (https://bugs.mojang.com/browse/MC-1)
 
