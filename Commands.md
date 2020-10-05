@@ -42,10 +42,10 @@ Keys and type are case insensitive
 Note: the ID of an attachment can be found in the change log where the attachment was added in the square brackets after the name of the attachment.
 
 ## ARISA_REMOVE_COMMENTS
-| Entry       | Value                    |
-| ----------- | ------------------------ |
-| Syntax      | `ARISA_FIXED <username>` |
-| Permissions | Mod+                     |
+| Entry       | Value                              |
+| ----------- | ---------------------------------- |
+| Syntax      | `ARISA_REMOVE_COMMENTS <username>` |
+| Permissions | Mod+                               |
 
 Note: the command is successful regardless of whether any comments by that user exist
 
