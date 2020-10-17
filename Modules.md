@@ -253,6 +253,20 @@ Resolves the ticket as `Awaiting Response` when it mentions `crash` but doesn't 
 - The description contains the word `crash`.
 - There are no valid crash reports in attachments or the description.
 
+## MultiplePlatforms
+| Entry | Value                                                                                                                            |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Name  | `MultiplePlatforms`                                                                                                              |
+| Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/MultiplePlatformsModule.kt) |
+
+Sets `Platform` to `targetPlatform` (as defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json)) when there is a duplicate link that leads to a ticket with different `Platform` to the one on the current issue.
+
+### Checks
+- Current `Platform` is in the whitelist, as defined by `platformWhitelist` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- There's an inwards `Duplicate` link that leads to a ticket with a different platform to the current `platform`.
+- The platform from the link is not blacklisted as defined by `transferredPlatformBlacklist` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- There's no tag that shows that the ticket is supposed to keep its platform, as defined by `keepPlatformTag` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+
 ## Piracy
 | Entry | Value                                                                                                                 |
 | ----- | --------------------------------------------------------------------------------------------------------------------- |
@@ -281,21 +295,6 @@ Hides privacy information like Email addresses in tickets or comments.
 - The comment was added after last run.
 - The comment is not restricted.
 - The comment contains session ID or Email.
-
-## MultiplePlatforms
-| Entry | Value                                                                                                                            |
-| ----- | -------------------------------------------------------------------------------------------------------------------------------- |
-| Name  | `MultiplePlatforms`                                                                                                              |
-| Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/MultiplePlatformsModule.kt) |
-
-Sets `Platform` to a certain target platform when there is a duplicate link that leads to a ticket with different `Platform` to the one on the current issue.
-
-### Checks
-- Current `Platform` is in the whitelist, as defined by `platformWhitelist` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
-- There's an inwards `Duplicate` link that leads to a ticket with a different platform to the current `platform`.
-- The platform from the link is not blacklisted as defined by `transferredPlatformBlacklist` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
-- There's no tag that shows that the ticket is supposed to keep its platform, as defined by `keepPlatformTag` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
-- The `Platform` is changed to `targetPlatform`, as defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
 
 
 ## RemoveIdenticalLink
