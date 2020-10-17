@@ -27,7 +27,7 @@ Last updated for pull request [#455](https://github.com/mojira/arisa-kt/pull/455
     - [Checks](#checks-11)
 - [MissingCrash](#missingcrash)
     - [Checks](#checks-12)
-- MultiplePlatforms(#multipleplatforms)
+- [MultiplePlatforms](#multipleplatforms)
     - [Checks](#checks-13)
 - [Piracy](#piracy)
     - [Checks](#checks-14)
