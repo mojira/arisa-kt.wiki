@@ -1,4 +1,4 @@
-Last updated for pull request [#412](https://github.com/mojira/arisa-kt/pull/412).
+Last updated for pull request [#455](https://github.com/mojira/arisa-kt/pull/455).
 
 - [Attachment](#attachment)
     - [Checks](#checks)
@@ -19,43 +19,47 @@ Last updated for pull request [#412](https://github.com/mojira/arisa-kt/pull/412
     - [Checks](#checks-7)
 - [HideImpostors](#hideimpostors)
     - [Checks](#checks-8)
-- [KeepPrivate](#keepprivate)
+- [KeepPlatform](#keepplatform)
     - [Checks](#checks-9)
-- [Language](#language)
+- [KeepPrivate](#keepprivate)
     - [Checks](#checks-10)
-- [MissingCrash](#missingcrash)
+- [Language](#language)
     - [Checks](#checks-11)
-- [Piracy](#piracy)
+- [MissingCrash](#missingcrash)
     - [Checks](#checks-12)
-- [Privacy](#privacy)
+- MultiplePlatforms(#multipleplatforms)
     - [Checks](#checks-13)
+- [Piracy](#piracy)
+    - [Checks](#checks-14)
+- [Privacy](#privacy)
+    - [Checks](#checks-15)
         - [For Setting Tickets to Private](#for-setting-tickets-to-private)
         - [For Restricting Comments to `staff`](#for-restricting-comments-to-staff)
 - [RemoveIdenticalLink](#removeidenticallink)
-    - [Checks](#checks-14)
-- [RemoveNonStaffMeqs](#removenonstaffmeqs)
-    - [Checks](#checks-15)
-- [RemoveTriagedMeqs](#removetriagedmeqs)
     - [Checks](#checks-16)
-- [ReopenAwaiting](#reopenawaiting)
+- [RemoveNonStaffMeqs](#removenonstaffmeqs)
     - [Checks](#checks-17)
-- [ReplaceText](#replacetext)
+- [RemoveTriagedMeqs](#removetriagedmeqs)
     - [Checks](#checks-18)
+- [ReopenAwaiting](#reopenawaiting)
+    - [Checks](#checks-19)
+- [ReplaceText](#replacetext)
+    - [Checks](#checks-20)
         - [For Description](#for-description)
         - [For Comments](#for-comments)
 - [ResolveTrash](#resolvetrash)
-    - [Checks](#checks-19)
-- [RevokeConfirmation](#revokeconfirmation)
-    - [Checks](#checks-20)
-- [TransferLinks](#transferlinks)
     - [Checks](#checks-21)
+- [RevokeConfirmation](#revokeconfirmation)
+    - [Checks](#checks-22)
+- [TransferLinks](#transferlinks)
+    - [Checks](#checks-23)
         - [For Removing Links from Children](#for-removing-links-from-children)
         - [For Adding Links to Parents](#for-adding-links-to-parents)
 - [TransferVersions](#transferversions)
-    - [Checks](#checks-22)
+    - [Checks](#checks-24)
 - [UpdateLinked](#updatelinked)
     - [Triggered](#triggered-1)
-    - [Checks](#checks-23)
+    - [Checks](#checks-25)
 
 ## Attachment
 | Entry | Value                                                                                                                     |
@@ -189,17 +193,31 @@ Hides the comments created by users who look like an impostor.
 - The comment is not restricted to `staff`.
 - The comment's author is not a `helper`, `global-moderators`, nor `staff`.
 
+## KeepPlatform
+| Entry | Value                                                                                                                       |
+| ----- | --------------------------------------------------------------------------------------------------------------------------- |
+| Name  | `KeepPlatform`                                                                                                               |
+| Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/KeepPlatformModule.kt) |
+
+Keep tickets containing certain tag with the same `Platform`.
+
+### Checks
+- Change log contains `Platform` changes.
+- Any of the comments is restricted to `staff` and contains the tag, as defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- Either there was a change by a user who is a `helper`, `global-moderators`, or `staff` after the comment, or there was any change after the comment (to get the saved platform)
+- saved platform and current `Platform` do not match
+
 ## KeepPrivate
 | Entry | Value                                                                                                                      |
 | ----- | -------------------------------------------------------------------------------------------------------------------------- |
 | Name  | `KeepPrivate`                                                                                                              |
 | Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/KeepPrivateModule.kt) |
 
-Keep tickets containing certain tag to private.
+Keep tickets containing certain tag as private.
 
 ### Checks
 - The `tag` is defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
-- Any of the comments are restricted to `staff` and contains the tag.
+- Any of the comments is restricted to `staff` and contains the tag.
 - The security level of the ticket is not set to private.
 
 ## Language
@@ -263,6 +281,22 @@ Hides privacy information like Email addresses in tickets or comments.
 - The comment was added after last run.
 - The comment is not restricted.
 - The comment contains session ID or Email.
+
+## MultiplePlatforms
+| Entry | Value                                                                                                                            |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Name  | `MultiplePlatforms`                                                                                                              |
+| Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/MultiplePlatformsModule.kt) |
+
+Sets `Platform` to a certain target platform when there is a duplicate link that leads to a ticket with different `Platform` to the one on the current issue.
+
+### Checks
+- Current `Platform` is in the whitelist, as defined by `platformWhitelist` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- There's an inwards `Duplicate` link that leads to a ticket with a different platform to the current `platform`.
+- The platform from the link is not blacklisted as defined by `transferredPlatformBlacklist` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- There's no tag that shows that the ticket is supposed to keep its platform, as defined by `keepPlatformTag` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- The `Platform` is changed to `targetPlatform`, as defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+
 
 ## RemoveIdenticalLink
 | Entry | Value                                                                                                                              |
