@@ -41,25 +41,27 @@ Last updated for pull request [#455](https://github.com/mojira/arisa-kt/pull/455
     - [Checks](#checks-17)
 - [RemoveTriagedMeqs](#removetriagedmeqs)
     - [Checks](#checks-18)
-- [ReopenAwaiting](#reopenawaiting)
+- [RemoveVersion](#removeversion)
     - [Checks](#checks-19)
-- [ReplaceText](#replacetext)
+- [ReopenAwaiting](#reopenawaiting)
     - [Checks](#checks-20)
+- [ReplaceText](#replacetext)
+    - [Checks](#checks-21)
         - [For Description](#for-description)
         - [For Comments](#for-comments)
 - [ResolveTrash](#resolvetrash)
-    - [Checks](#checks-21)
-- [RevokeConfirmation](#revokeconfirmation)
     - [Checks](#checks-22)
-- [TransferLinks](#transferlinks)
+- [RevokeConfirmation](#revokeconfirmation)
     - [Checks](#checks-23)
+- [TransferLinks](#transferlinks)
+    - [Checks](#checks-24)
         - [For Removing Links from Children](#for-removing-links-from-children)
         - [For Adding Links to Parents](#for-adding-links-to-parents)
 - [TransferVersions](#transferversions)
-    - [Checks](#checks-24)
+    - [Checks](#checks-25)
 - [UpdateLinked](#updatelinked)
     - [Triggered](#triggered-1)
-    - [Checks](#checks-25)
+    - [Checks](#checks-26)
 
 ## Attachment
 | Entry | Value                                                                                                                     |
@@ -334,6 +336,18 @@ Replaces MEQS tags in already triaged tickets with `MEQS_ARISA_REMOVED`.
 - The ticket has been triaged by either
     - Has a `Mojang Priority`; OR
     - Has a `Triaged Time`.
+
+## RemoveVersion
+| Entry | Value                                                                                                                            |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Name  | `RemoveVersion`                                                                                                                               |
+| Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/RemoveVersionModule.kt) |
+
+Removes affected versions added to resolved tickets.
+
+### Checks
+- The ticket is resolved.
+- Affected versions have been added by a normal user.
 
 ## ReopenAwaiting
 | Entry | Value                                                                                                                         |
