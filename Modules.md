@@ -1,4 +1,4 @@
-Last updated for pull request [#455](https://github.com/mojira/arisa-kt/pull/455).
+Last updated for pull request [#477](https://github.com/mojira/arisa-kt/pull/477).
 
 - [Attachment](#attachment)
     - [Checks](#checks)
@@ -176,8 +176,8 @@ the ticket has.
 ### Checks
 - Get all the versions of the ticket that are added after last run by non-`staff` users.
 - Any of those versions is a future version.
-- The project of this ticket has a non-future version.
-- Adds the latest non-future version to `Affected Versions` and removes all the future versions. If the future version
+- The project of this ticket has a released version.
+- Adds the latest released version to `Affected Versions` and removes all the future versions. If the future version
   was the only version the ticket has, resolves the ticket as `Awaiting Response`.
 
 ## HideImpostors
