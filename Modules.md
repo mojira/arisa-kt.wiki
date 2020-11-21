@@ -368,7 +368,7 @@ be reopened because of the `MEQS_KEEP_AR` tag or because the ticket is too old.
 - There is no `MEQS_KEEP_AR` tag.
 - The ticket was resolved within the `softARDays` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json)
   OR the update is done by the reporter.
-- If all the other checks pass but not the last two, adds a comment to indicate the user.
+- If all the other checks pass but not the last two, adds a comment to indicate the user unless it has already been commented before.
 
 ## ReplaceText
 | Entry | Value                                                                                                                      |
