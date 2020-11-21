@@ -1,4 +1,4 @@
-Last updated for pull request [#477](https://github.com/mojira/arisa-kt/pull/477).
+Last updated for pull request [#485](https://github.com/mojira/arisa-kt/pull/485).
 
 - [Attachment](#attachment)
     - [Checks](#checks)
