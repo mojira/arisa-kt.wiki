@@ -35,7 +35,7 @@ Last updated for pull request [#523](https://github.com/mojira/arisa-kt/pull/523
     - [Checks](#checks-15)
         - [For Setting Tickets to Private](#for-setting-tickets-to-private)
         - [For Restricting Comments to `staff`](#for-restricting-comments-to-staff)
-- [PrivateDuplicate])(#privateduplicate)
+- [PrivateDuplicate](#privateduplicate)
     - [Checks](#checks-16)
         - [For Transferring MEQS Comment](#for-transferring-meqs-comment)
 - [RemoveIdenticalLink](#removeidenticallink)
