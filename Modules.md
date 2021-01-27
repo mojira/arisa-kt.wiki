@@ -1,4 +1,4 @@
-Last updated for pull request [#485](https://github.com/mojira/arisa-kt/pull/485).
+Last updated for pull request [#523](https://github.com/mojira/arisa-kt/pull/523).
 
 - [Attachment](#attachment)
     - [Checks](#checks)
@@ -35,33 +35,36 @@ Last updated for pull request [#485](https://github.com/mojira/arisa-kt/pull/485
     - [Checks](#checks-15)
         - [For Setting Tickets to Private](#for-setting-tickets-to-private)
         - [For Restricting Comments to `staff`](#for-restricting-comments-to-staff)
-- [RemoveIdenticalLink](#removeidenticallink)
+- [PrivateDuplicate])(#privateduplicate)
     - [Checks](#checks-16)
-- [RemoveNonStaffMeqs](#removenonstaffmeqs)
+        - [For Transferring MEQS Comment](#for-transferring-meqs-comment)
+- [RemoveIdenticalLink](#removeidenticallink)
     - [Checks](#checks-17)
-- [RemoveTriagedMeqs](#removetriagedmeqs)
+- [RemoveNonStaffMeqs](#removenonstaffmeqs)
     - [Checks](#checks-18)
-- [RemoveVersion](#removeversion)
+- [RemoveTriagedMeqs](#removetriagedmeqs)
     - [Checks](#checks-19)
-- [ReopenAwaiting](#reopenawaiting)
+- [RemoveVersion](#removeversion)
     - [Checks](#checks-20)
-- [ReplaceText](#replacetext)
+- [ReopenAwaiting](#reopenawaiting)
     - [Checks](#checks-21)
+- [ReplaceText](#replacetext)
+    - [Checks](#checks-22)
         - [For Description](#for-description)
         - [For Comments](#for-comments)
 - [ResolveTrash](#resolvetrash)
-    - [Checks](#checks-22)
-- [RevokeConfirmation](#revokeconfirmation)
     - [Checks](#checks-23)
-- [TransferLinks](#transferlinks)
+- [RevokeConfirmation](#revokeconfirmation)
     - [Checks](#checks-24)
+- [TransferLinks](#transferlinks)
+    - [Checks](#checks-25)
         - [For Removing Links from Children](#for-removing-links-from-children)
         - [For Adding Links to Parents](#for-adding-links-to-parents)
 - [TransferVersions](#transferversions)
-    - [Checks](#checks-25)
+    - [Checks](#checks-26)
 - [UpdateLinked](#updatelinked)
     - [Triggered](#triggered-1)
-    - [Checks](#checks-26)
+    - [Checks](#checks-27)
 
 ## Attachment
 | Entry | Value                                                                                                                     |
@@ -298,6 +301,22 @@ Hides privacy information like Email addresses in tickets or comments.
 - The comment is not restricted.
 - The comment contains session ID or Email.
 
+## PrivateDuplicate
+| Entry | Value                                                                                                                              |
+| ----- | ---------------------------------------------------------------------------------------------------------------------------------- |
+| Name  | `PrivateDuplicate`                                                                                                                                 |
+| Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/PrivateDuplicateModule.kt) |
+
+Transfers security level and MEQS comment to a report's duplicates.
+
+### Checks
+- The `keepPrivateTag` is defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- The ticket has links.
+- At least one link is outwards and duplicate.
+- The ticket is not set to private.
+- The linked report is private.
+#### For Transferring MEQS Comment
+- Any of the comments on the linked report is restricted to `staff` and contains the keepPrivateTag.
 
 ## RemoveIdenticalLink
 | Entry | Value                                                                                                                              |
