@@ -5,6 +5,7 @@ Last updated for pull request [#451](https://github.com/mojira/arisa-kt/pull/451
 - [ARISA_FIXED](#arisa_fixed)
 - [ARISA_PURGE_ATTACHMENT](#arisa_purge_attachment)
 - [ARISA_REMOVE_COMMENTS](#arisa_remove_comments)
+- [ARISA_REMOVE_USER](#arisa_remove_user)
 - [ARISA_REMOVE_LINKS](#arisa_remove_links)
 
 ## ARISA_ADD_LINKS
@@ -46,6 +47,18 @@ Note: the ID of an attachment can be found in the change log where the attachmen
 | ----------- | ---------------------------------- |
 | Syntax      | `ARISA_REMOVE_COMMENTS <username>` |
 | Permissions | Mod+                               |
+
+Finds all comments created by the user on a specific report and restricts them
+
+Note: the command is successful regardless of whether any comments by that user exist
+
+## ARISA_REMOVE_USER
+| Entry       | Value                              |
+| ----------- | ---------------------------------- |
+| Syntax      | `ARISA_REMOVE_USER <username>` |
+| Permissions | Mod+                               |
+
+Finds all comments created by the user on any report and restricts them
 
 Note: the command is successful regardless of whether any comments by that user exist
 
