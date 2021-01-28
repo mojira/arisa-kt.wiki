@@ -40,7 +40,7 @@ Keys and type are case insensitive
 | Syntax      | `ARISA_PURGE_ATTACHMENT <start ID> [<stop ID>]` |
 | Permissions | Mod+                                            |
 
-Note: the ID of an attachment can be found in the change log where the attachment was added in the square brackets after the name of the attachment.
+Note: the numeric ID of an attachment can be found in the change log or in the link of it.
 
 Pro tip: use `ARISA_PURGE_ATTACHMENT 0` to remove all attachments from a ticket.
 
