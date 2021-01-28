@@ -42,6 +42,8 @@ Keys and type are case insensitive
 
 Note: the ID of an attachment can be found in the change log where the attachment was added in the square brackets after the name of the attachment.
 
+Pro tip: use `ARISA_PURGE_ATTACHMENT 0` to remove all attachments from a ticket.
+
 ## ARISA_REMOVE_COMMENTS
 | Entry       | Value                              |
 | ----------- | ---------------------------------- |
