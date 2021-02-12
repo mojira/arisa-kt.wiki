@@ -42,29 +42,31 @@ Last updated for pull request [#523](https://github.com/mojira/arisa-kt/pull/523
     - [Checks](#checks-17)
 - [RemoveNonStaffMeqs](#removenonstaffmeqs)
     - [Checks](#checks-18)
-- [RemoveTriagedMeqs](#removetriagedmeqs)
+- [RemoveSpam](#removespam)
     - [Checks](#checks-19)
-- [RemoveVersion](#removeversion)
+- [RemoveTriagedMeqs](#removetriagedmeqs)
     - [Checks](#checks-20)
-- [ReopenAwaiting](#reopenawaiting)
+- [RemoveVersion](#removeversion)
     - [Checks](#checks-21)
-- [ReplaceText](#replacetext)
+- [ReopenAwaiting](#reopenawaiting)
     - [Checks](#checks-22)
+- [ReplaceText](#replacetext)
+    - [Checks](#checks-23)
         - [For Description](#for-description)
         - [For Comments](#for-comments)
 - [ResolveTrash](#resolvetrash)
-    - [Checks](#checks-23)
-- [RevokeConfirmation](#revokeconfirmation)
     - [Checks](#checks-24)
-- [TransferLinks](#transferlinks)
+- [RevokeConfirmation](#revokeconfirmation)
     - [Checks](#checks-25)
+- [TransferLinks](#transferlinks)
+    - [Checks](#checks-26)
         - [For Removing Links from Children](#for-removing-links-from-children)
         - [For Adding Links to Parents](#for-adding-links-to-parents)
 - [TransferVersions](#transferversions)
-    - [Checks](#checks-26)
+    - [Checks](#checks-27)
 - [UpdateLinked](#updatelinked)
     - [Triggered](#triggered-1)
-    - [Checks](#checks-27)
+    - [Checks](#checks-28)
 
 ## Attachment
 | Entry | Value                                                                                                                     |
@@ -342,6 +344,20 @@ Removes MEQS tags added by non-staff users.
 ### Checks
 - The comment is a MEQS tag.
 - The comment is not restricted to `global-moderators` nor `staff`.
+
+## RemoveSpam
+| Entry | Value                                                                                                                            |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Name  | `RemoveSpam`                                                                                                                               |
+| Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/RemoveSpamModule.kt) |
+
+Restricts comments that follow certain patterns (can be configured in config).
+
+### Checks
+- The comment
+    - is new (created after the last bot run)
+    - was not posted by someone in the `helper`, `staff`, or `global-moderators` group
+    - is not restricted already
 
 ## RemoveTriagedMeqs
 | Entry | Value                                                                                                                            |
