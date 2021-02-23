@@ -1,4 +1,4 @@
-Last updated for pull request [#562](https://github.com/mojira/arisa-kt/pull/562).
+Last updated for pull request [#557](https://github.com/mojira/arisa-kt/pull/557).
 
 - [Attachment](#attachment)
     - [Checks](#checks)
@@ -15,60 +15,58 @@ Last updated for pull request [#562](https://github.com/mojira/arisa-kt/pull/562
     - [Checks](#checks-5)
 - [EmptyModule](#emptymodule)
     - [Checks](#checks-6)
-- [FixCapitalization](#fixcapitalization)
-    - [Checks](#checks-7)
 - [FutureVersion](#futureversion)
-    - [Checks](#checks-8)
+    - [Checks](#checks-7)
 - [HideImpostors](#hideimpostors)
-    - [Checks](#checks-9)
+    - [Checks](#checks-8)
 - [KeepPlatform](#keepplatform)
-    - [Checks](#checks-10)
+    - [Checks](#checks-9)
 - [KeepPrivate](#keepprivate)
-    - [Checks](#checks-11)
+    - [Checks](#checks-10)
 - [Language](#language)
-    - [Checks](#checks-12)
+    - [Checks](#checks-11)
 - [MissingCrash](#missingcrash)
-    - [Checks](#checks-13)
+    - [Checks](#checks-12)
 - [MultiplePlatforms](#multipleplatforms)
-    - [Checks](#checks-14)
+    - [Checks](#checks-13)
 - [Piracy](#piracy)
-    - [Checks](#checks-15)
+    - [Checks](#checks-14)
 - [Privacy](#privacy)
-    - [Checks](#checks-16)
+    - [Checks](#checks-15)
         - [For Setting Tickets to Private](#for-setting-tickets-to-private)
         - [For Restricting Comments to `staff`](#for-restricting-comments-to-staff)
 - [PrivateDuplicate](#privateduplicate)
-    - [Checks](#checks-17)
+    - [Checks](#checks-16)
         - [For Transferring MEQS Comment](#for-transferring-meqs-comment)
 - [RemoveIdenticalLink](#removeidenticallink)
-    - [Checks](#checks-18)
+    - [Checks](#checks-17)
 - [RemoveNonStaffMeqs](#removenonstaffmeqs)
-    - [Checks](#checks-19)
+    - [Checks](#checks-18)
 - [RemoveSpam](#removespam)
-    - [Checks](#checks-20)
+    - [Checks](#checks-19)
 - [RemoveTriagedMeqs](#removetriagedmeqs)
-    - [Checks](#checks-21)
+    - [Checks](#checks-20)
 - [RemoveVersion](#removeversion)
-    - [Checks](#checks-22)
+    - [Checks](#checks-21)
 - [ReopenAwaiting](#reopenawaiting)
-    - [Checks](#checks-23)
+    - [Checks](#checks-22)
 - [ReplaceText](#replacetext)
-    - [Checks](#checks-24)
+    - [Checks](#checks-23)
         - [For Description](#for-description)
         - [For Comments](#for-comments)
 - [ResolveTrash](#resolvetrash)
-    - [Checks](#checks-25)
+    - [Checks](#checks-24)
 - [RevokeConfirmation](#revokeconfirmation)
-    - [Checks](#checks-26)
+    - [Checks](#checks-25)
 - [TransferLinks](#transferlinks)
-    - [Checks](#checks-27)
+    - [Checks](#checks-26)
         - [For Removing Links from Children](#for-removing-links-from-children)
         - [For Adding Links to Parents](#for-adding-links-to-parents)
 - [TransferVersions](#transferversions)
-    - [Checks](#checks-28)
+    - [Checks](#checks-27)
 - [UpdateLinked](#updatelinked)
     - [Triggered](#triggered-1)
-    - [Checks](#checks-29)
+    - [Checks](#checks-28)
 
 ## Attachment
 | Entry | Value                                                                                                                     |
@@ -170,17 +168,6 @@ Resolves an empty report as `Incomplete`.
     - Both description and environment are the built-in placeholder texts provided by Mojira; OR
     - Both description and environment are shorter than 5 characters.
 - The ticket doesn't have any attachments.
-
-## FixCapitalization
-| Entry | Value                                                                                                                        |
-| ----- | ---------------------------------------------------------------------------------------------------------------------------- |
-| Name  | `FixCapitalization`                                                                                                              |
-| Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/FixCapitalizationModule.kt) |
-
-Fixes the capitalization of sentences that have each word capitalized.
-
-### Checks
-- Get any complete sentence in the description with every word capitalized.
 
 ## FutureVersion
 | Entry | Value                                                                                                                        |
