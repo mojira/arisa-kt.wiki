@@ -1,4 +1,4 @@
-Last updated for pull request [#531](https://github.com/mojira/arisa-kt/pull/531).
+Last updated for pull request [#562](https://github.com/mojira/arisa-kt/pull/562).
 
 - [Attachment](#attachment)
     - [Checks](#checks)
@@ -15,58 +15,60 @@ Last updated for pull request [#531](https://github.com/mojira/arisa-kt/pull/531
     - [Checks](#checks-5)
 - [EmptyModule](#emptymodule)
     - [Checks](#checks-6)
-- [FutureVersion](#futureversion)
+- [FixCapitalization](#fixcapitalization)
     - [Checks](#checks-7)
-- [HideImpostors](#hideimpostors)
+- [FutureVersion](#futureversion)
     - [Checks](#checks-8)
-- [KeepPlatform](#keepplatform)
+- [HideImpostors](#hideimpostors)
     - [Checks](#checks-9)
-- [KeepPrivate](#keepprivate)
+- [KeepPlatform](#keepplatform)
     - [Checks](#checks-10)
-- [Language](#language)
+- [KeepPrivate](#keepprivate)
     - [Checks](#checks-11)
-- [MissingCrash](#missingcrash)
+- [Language](#language)
     - [Checks](#checks-12)
-- [MultiplePlatforms](#multipleplatforms)
+- [MissingCrash](#missingcrash)
     - [Checks](#checks-13)
-- [Piracy](#piracy)
+- [MultiplePlatforms](#multipleplatforms)
     - [Checks](#checks-14)
-- [Privacy](#privacy)
+- [Piracy](#piracy)
     - [Checks](#checks-15)
+- [Privacy](#privacy)
+    - [Checks](#checks-16)
         - [For Setting Tickets to Private](#for-setting-tickets-to-private)
         - [For Restricting Comments to `staff`](#for-restricting-comments-to-staff)
 - [PrivateDuplicate](#privateduplicate)
-    - [Checks](#checks-16)
+    - [Checks](#checks-17)
         - [For Transferring MEQS Comment](#for-transferring-meqs-comment)
 - [RemoveIdenticalLink](#removeidenticallink)
-    - [Checks](#checks-17)
-- [RemoveNonStaffMeqs](#removenonstaffmeqs)
     - [Checks](#checks-18)
-- [RemoveSpam](#removespam)
+- [RemoveNonStaffMeqs](#removenonstaffmeqs)
     - [Checks](#checks-19)
-- [RemoveTriagedMeqs](#removetriagedmeqs)
+- [RemoveSpam](#removespam)
     - [Checks](#checks-20)
-- [RemoveVersion](#removeversion)
+- [RemoveTriagedMeqs](#removetriagedmeqs)
     - [Checks](#checks-21)
-- [ReopenAwaiting](#reopenawaiting)
+- [RemoveVersion](#removeversion)
     - [Checks](#checks-22)
-- [ReplaceText](#replacetext)
+- [ReopenAwaiting](#reopenawaiting)
     - [Checks](#checks-23)
+- [ReplaceText](#replacetext)
+    - [Checks](#checks-24)
         - [For Description](#for-description)
         - [For Comments](#for-comments)
 - [ResolveTrash](#resolvetrash)
-    - [Checks](#checks-24)
-- [RevokeConfirmation](#revokeconfirmation)
     - [Checks](#checks-25)
-- [TransferLinks](#transferlinks)
+- [RevokeConfirmation](#revokeconfirmation)
     - [Checks](#checks-26)
+- [TransferLinks](#transferlinks)
+    - [Checks](#checks-27)
         - [For Removing Links from Children](#for-removing-links-from-children)
         - [For Adding Links to Parents](#for-adding-links-to-parents)
 - [TransferVersions](#transferversions)
-    - [Checks](#checks-27)
+    - [Checks](#checks-28)
 - [UpdateLinked](#updatelinked)
     - [Triggered](#triggered-1)
-    - [Checks](#checks-28)
+    - [Checks](#checks-29)
 
 ## Attachment
 | Entry | Value                                                                                                                     |
@@ -168,6 +170,17 @@ Resolves an empty report as `Incomplete`.
     - Both description and environment are the built-in placeholder texts provided by Mojira; OR
     - Both description and environment are shorter than 5 characters.
 - The ticket doesn't have any attachments.
+
+## FixCapitalization
+| Entry | Value                                                                                                                        |
+| ----- | ---------------------------------------------------------------------------------------------------------------------------- |
+| Name  | `FixCapitalization`                                                                                                              |
+| Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/FixCapitalizationModule.kt) |
+
+Fixes the capitalization of sentences that have each word capitalized.
+
+### Checks
+- Get any complete sentence in the description with every word capitalized.
 
 ## FutureVersion
 | Entry | Value                                                                                                                        |
