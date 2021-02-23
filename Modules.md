@@ -80,7 +80,7 @@ Removes attachments ending with certain extensions and adds a comment to inform 
 
 ### Checks
 - There are attachments ending with any of the extensions 
-  listed in `extensionBlacklist` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+  listed in `extensionBlacklist` in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
 
 ## CHK
 | Entry | Value                                                                                                              |
@@ -118,8 +118,8 @@ Executes [commands](Commands.md).
 Sets `Confirmation Status` to `Community Consensus` when the amount of duplicated tickets is greater than the threshold.
 
 ### Checks
-- The `Confirmation Status` field is listed in the `confirmationStatusWhitelist` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
-- The amount of duplicated tickets that have unique reporters is greater than the `linkedThreshold` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- The `Confirmation Status` field is listed in the `confirmationStatusWhitelist` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
+- The amount of duplicated tickets that have unique reporters is greater than the `linkedThreshold` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
 
 ## Crash
 | Entry | Value                                                                                                                |
@@ -133,9 +133,9 @@ Detects the crash reports of the ticket and resolves it as Duplicate/Invalid acc
 - The `Confirmation Status` is `Unconfirmed`.
 - The `Mojang Priority` is `null`.
 - There are newly uploaded crash reports.
-    - The extensions of the crash report can be defined in `crashExtensions` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+    - The extensions of the crash report can be defined in `crashExtensions` in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
 - All of the crash reports are either modded or duplicates of other tickets.
-    - A list of the parents can be defined in `duplicates` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+    - A list of the parents can be defined in `duplicates` in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
 
 ## DuplicateMessage
 | Entry | Value                                                                                                                           |
@@ -147,14 +147,14 @@ Adds comment to indicate that this ticket is a duplicate if no one mentioned it 
 
 ### Triggered
 
-This module is triggered after the tickets are updated for `commentDelayMinutes` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json)
+This module is triggered after the tickets are updated for `commentDelayMinutes` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml)
 
 ### Checks
-- A duplicate link was created in `commentDelayMinutes` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json)
+- A duplicate link was created in `commentDelayMinutes` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml)
   before last run.
 - None of the duplicate links that were added to this ticket have been mentioned in any public comments.
 - The ticket currently has parents.
-- Adds the comment corresponding to the parents' security levels/resolutions/keys according to all the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- Adds the comment corresponding to the parents' security levels/resolutions/keys according to all the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
 
 ## EmptyModule
 | Entry | Value                                                                                                                |
@@ -223,7 +223,7 @@ Keep tickets containing certain tag with the same `Platform`.
 
 ### Checks
 - Change log contains `Platform` changes.
-- Any of the comments is restricted to `staff` and contains the tag, as defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- Any of the comments is restricted to `staff` and contains the tag, as defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
 - Either there was a change by a user who is a `helper`, `global-moderators`, or `staff` after the comment, or there was any change after the comment (to get the saved platform)
 - saved platform and current `Platform` do not match
 
@@ -236,7 +236,7 @@ Keep tickets containing certain tag with the same `Platform`.
 Keep tickets containing certain tag as private.
 
 ### Checks
-- The `tag` is defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- The `tag` is defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
 - Any of the comments is restricted to `staff` and contains the tag.
 - The security level of the ticket is not set to private.
 
@@ -254,8 +254,8 @@ Resolves tickets that are not in English as `Invalid`.
 - Combines the summary and the description of the ticket together, separated with a space (` `). 
   An dot (`.`) will be appended at the end of the summary and the description if there isn't any. 
   Also if the summary is included in the description, only the description will be detected, vice versa.
-- The length of the combined text exceeds the `lengthThreshold` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
-- The detected language is not listed in the `allowedLanguages` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json)
+- The length of the combined text exceeds the `lengthThreshold` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
+- The detected language is not listed in the `allowedLanguages` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml)
   with a percentage greater than `0.7`.
 
 ## MissingCrash
@@ -279,13 +279,13 @@ Resolves the ticket as `Awaiting Response` when it mentions `crash` but doesn't 
 | Name  | `MultiplePlatforms`                                                                                                              |
 | Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/MultiplePlatformsModule.kt) |
 
-Sets `Platform` to `targetPlatform` (as defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json)) when there is a duplicate link that leads to a ticket with different `Platform` to the one on the current issue.
+Sets `Platform` to `targetPlatform` (as defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml)) when there is a duplicate link that leads to a ticket with different `Platform` to the one on the current issue.
 
 ### Checks
-- Current `Platform` is in the whitelist, as defined by `platformWhitelist` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- Current `Platform` is in the whitelist, as defined by `platformWhitelist` in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
 - There's an inwards `Duplicate` link that leads to a ticket with a different platform to the current `platform`.
-- The platform from the link is not blacklisted as defined by `transferredPlatformBlacklist` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
-- There's no tag that shows that the ticket is supposed to keep its platform, as defined by `keepPlatformTag` in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- The platform from the link is not blacklisted as defined by `transferredPlatformBlacklist` in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
+- There's no tag that shows that the ticket is supposed to keep its platform, as defined by `keepPlatformTag` in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
 
 ## Piracy
 | Entry | Value                                                                                                                 |
@@ -297,7 +297,7 @@ Resolves tickets about pirated games as `Invalid`.
 
 ### Checks
 - The ticket was created after last run.
-- Any of the description, environment, and/or summary contains any of the `piracySignatures` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- Any of the description, environment, and/or summary contains any of the `piracySignatures` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
 
 ## Privacy
 | Entry | Value                                                                                                                  |
@@ -325,7 +325,7 @@ Hides privacy information like Email addresses in tickets or comments.
 Transfers security level and MEQS comment to a report's duplicates.
 
 ### Checks
-- The `keepPrivateTag` is defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- The `keepPrivateTag` is defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
 - The ticket has links.
 - At least one link is outwards and duplicate.
 - The ticket is not set to private.
@@ -364,7 +364,7 @@ Removes MEQS tags added by non-staff users.
 | Name  | `RemoveSpam`                                                                                                                               |
 | Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/RemoveSpamModule.kt) |
 
-Restricts comments that follow certain patterns (can be configured in config).
+Restricts comments that follow certain patterns (can be configured in [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml)).
 
 ### Checks
 - The comment
@@ -410,12 +410,12 @@ be reopened because of the `MEQS_KEEP_AR` tag or because the ticket is too old.
 - The ticket is resolved as `Awaiting Response`.
 - The ticket was updated after it was created for two seconds.
 - There are valid updates after the ticket was resolved:
-    - Comments that are posted by users not having the `blacklistedRoles` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json);
+    - Comments that are posted by users not having the `blacklistedRoles` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml);
       OR
     - Changes that are done by the reporter.
 - There is no `MEQS_KEEP_AR` tag.
 - If there is a `ARISA_REOPEN_OP` tag, the bug report can only be reopened by the reporter.
-- The ticket was resolved within the `softARDays` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json)
+- The ticket was resolved within the `softARDays` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml)
   OR the update is done by the reporter.
 - If all the other checks pass but not the last two, adds a comment to indicate the user unless it has already been commented before.
 
@@ -499,9 +499,9 @@ Updates the `Linked` field to indicate the amount of duplicates of this ticket.
 
 ### Triggered
 
-This module is triggered after the tickets are updated for `updateIntervalHours` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+This module is triggered after the tickets are updated for `updateIntervalHours` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
 
 ### Checks
 - The amount of duplicates calculated from the change log is not the same as the value of the `Linked` field.
 - There are link changes after the `Linked` field was last updated.
-- The first link change after the `Linked` field was last updated is not within `updateIntervalHours` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/arisa.json).
+- The first link change after the `Linked` field was last updated is not within `updateIntervalHours` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
