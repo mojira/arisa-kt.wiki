@@ -1,7 +1,8 @@
-Last updated for pull request [#512](https://github.com/mojira/arisa-kt/pull/512).
+Last updated for pull request [#568](https://github.com/mojira/arisa-kt/pull/568).
 
 - [ARISA_ADD_LINKS](#arisa_add_links)
 - [ARISA_ADD_VERSION](#arisa_add_version)
+- [ARISA_FIX_CAPITALIZATION](#arisa_fix_capitalization)
 - [ARISA_FIXED](#arisa_fixed)
 - [ARISA_PURGE_ATTACHMENT](#arisa_purge_attachment)
 - [ARISA_REMOVE_COMMENTS](#arisa_remove_comments)
@@ -27,6 +28,14 @@ Keys and type are case insensitive
 | ----------- | ----------------------------- |
 | Syntax      | `ARISA_ADD_VERSION <version>` |
 | Permissions | Helper+                       |
+
+## ARISA_FIX_CAPITALIZATION
+| Entry       | Value                                    |
+| ----------- | ---------------------------------------- |
+| Syntax      | `ARISA_FIX_CAPITALIZATION "description"` |
+| Permissions | Helper+                                  |
+
+Lowercases sentences in which the first letter of each word is capitalized.
 
 ## ARISA_FIXED
 | Entry       | Value                   |
