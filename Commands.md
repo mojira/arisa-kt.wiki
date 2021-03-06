@@ -46,12 +46,14 @@ Lowercases sentences in which the first letter of each word is capitalized.
 ## ARISA_PURGE_ATTACHMENT
 | Entry       | Value                                           |
 | ----------- | ----------------------------------------------- |
-| Syntax      | `ARISA_PURGE_ATTACHMENT <start ID> [<stop ID>]` |
+| Syntax      | `ARISA_PURGE_ATTACHMENT <username> [<min ID>] [<max ID>]` |
 | Permissions | Mod+                                            |
 
-Note: the numeric ID of an attachment can be found in the change log or in the link of it.
+Deletes all attachments on the ticket by user with the username if the attachment ID is between min ID and max ID.
 
-Pro tip: use `ARISA_PURGE_ATTACHMENT 0` to remove all attachments from a ticket.
+Without specifying min/max ID, all attachments by that user are deleted.
+
+Note: the numeric ID of an attachment can be found in the change log or in the link of it.
 
 ## ARISA_REMOVE_COMMENTS
 | Entry       | Value                              |
@@ -69,9 +71,9 @@ Note: the command is successful regardless of whether any comments by that user 
 | Syntax      | `ARISA_REMOVE_USER <username>` |
 | Permissions | Mod+                               |
 
-Finds all comments created by the user on any report and restricts them
+Finds all comments and attachments created by the user on any report and restricts or deletes them, respectively.
 
-Note: the command is successful regardless of whether any comments by that user exist
+Note: The command executes successfully regardless of whether any comments by that user exist. The bot will report back with a new comment when it has finished removing the user.
 
 ## ARISA_REMOVE_LINKS
 | Entry       | Value                                              |
