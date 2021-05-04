@@ -71,7 +71,7 @@ Note: the command is successful regardless of whether any comments by that user 
 | Syntax      | `ARISA_REMOVE_CONTENT <username>` |
 | Permissions | Mod+                               |
 
-(Formerly ARISA_REMOVE_USER)
+(Formerly `ARISA_REMOVE_USER`)
 
 Finds all comments and attachments created by the user on any report and restricts or deletes them, respectively.
 
