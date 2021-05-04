@@ -150,7 +150,7 @@ This module is triggered after the tickets are updated for `commentDelayMinutes`
 ### Checks
 - A duplicate link was created in `commentDelayMinutes` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml)
   before last run.
-- The ticket doesn't have a staff restricted comment posted by a volunteer containing `ARISA_NO_DUPLICATE_MESSAGE`, `ARISA_NO_DUPE_MSG`, or a combination of the abbreviations.
+- The ticket doesn't have a staff restricted comment posted by a volunteer containing `ARISA_NO_DUPLICATE_MESSAGE`, `ARISA_NO_DUPE_MSG`, or a combination of these abbreviations.
 - None of the duplicate links that were added to this ticket have been mentioned in any public comments.
 - The ticket currently has parents.
 - Adds the comment corresponding to the parents' security levels/resolutions/keys according to all the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml).
