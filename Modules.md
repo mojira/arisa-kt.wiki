@@ -397,9 +397,10 @@ be reopened because of the `MEQS_KEEP_AR` tag or because the ticket is too old.
 ### Checks
 - The ticket is resolved as `Awaiting Response`.
 - The ticket was updated after it was created for two seconds.
-- There are valid updates after the ticket was resolved:
-    - Comments that are posted by users not having the `blacklistedRoles` defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml);
-      OR
+- There are valid updates after the ticket was resolved. Valid updates are:
+    - Comments that are posted by users, except for:
+        - Comments from users with one of the roles in `blacklistedRoles` as defined in the [config](https://github.com/mojira/arisa-kt/blob/master/config/config.yml)
+        - Comments from new users (users that don't have any comments or non-trash bug reports that are older than 24 hours)
     - Changes that are done by the reporter.
 - There is no `MEQS_KEEP_AR` tag.
 - If there is a `ARISA_REOPEN_OP` tag, the bug report can only be reopened by the reporter.
