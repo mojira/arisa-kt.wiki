@@ -4,6 +4,7 @@ Last updated for pull request [#594](https://github.com/mojira/arisa-kt/pull/594
 - [ARISA_ADD_VERSION](#arisa_add_version)
 - [ARISA_FIX_CAPITALIZATION](#arisa_fix_capitalization)
 - [ARISA_FIXED](#arisa_fixed)
+- [ARISA_LIST_USER_ACTIVITY](#arisa_list_user_activity)
 - [ARISA_PURGE_ATTACHMENT](#arisa_purge_attachment)
 - [ARISA_REMOVE_COMMENTS](#arisa_remove_comments)
 - [ARISA_REMOVE_CONTENT](#arisa_remove_content)
@@ -42,6 +43,14 @@ Lowercases sentences in which the first letter of each word is capitalized.
 | ----------- | ----------------------- |
 | Syntax      | `ARISA_FIXED <version>` |
 | Permissions | Mod+                    |
+
+## ARISA_LIST_USER_ACTIVITY
+| Entry       | Value                                           |
+| ----------- | ----------------------------------------------- |
+| Syntax      | `ARISA_LIST_USER_ACTIVITY <username>`           |
+| Permissions | Mod+                                            |
+
+List all recent activity (up to 50 items) by the given user in a new mod+ comment.
 
 ## ARISA_PURGE_ATTACHMENT
 | Entry       | Value                                           |
