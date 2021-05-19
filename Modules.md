@@ -1,4 +1,4 @@
-Last updated for pull request [#594](https://github.com/mojira/arisa-kt/pull/594).
+Last updated for pull request [#644](https://github.com/mojira/arisa-kt/pull/644).
 
 - [Attachment](#attachment)
     - [Checks](#checks)
@@ -40,7 +40,7 @@ Last updated for pull request [#594](https://github.com/mojira/arisa-kt/pull/594
         - [For Transferring MEQS Comment](#for-transferring-meqs-comment)
 - [RemoveIdenticalLink](#removeidenticallink)
     - [Checks](#checks-17)
-- [RemoveNonStaffMeqs](#removenonstaffmeqs)
+- [RemoveNonStaffTags](#removenonstafftags)
     - [Checks](#checks-18)
 - [RemoveSpam](#removespam)
     - [Checks](#checks-19)
@@ -334,17 +334,17 @@ Removes identical links from the ticket.
 - The link has the same type, direction, and linked ticket as any other link. 
     - The direction of `Relates to` link isn't checked.
 
-## RemoveNonStaffMeqs
+## RemoveNonStaffTags
 | Entry | Value                                                                                                                             |
 | ----- | --------------------------------------------------------------------------------------------------------------------------------- |
-| Name  | `RemoveNonStaffMeqs`                                                                                                                                |
-| Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/RemoveNonStaffMeqsModule.kt) |
+| Name  | `RemoveNonStaffTags`                                                                                                                                |
+| Class | [Link](https://github.com/mojira/arisa-kt/blob/master/src/main/kotlin/io/github/mojira/arisa/modules/RemoveNonStaffTagsModule.kt) |
 
-Removes MEQS tags added by non-staff users.
+Removes specified tags added by non-volunteer users.
 
 ### Checks
-- The comment is a MEQS tag.
-- The comment is not restricted to `global-moderators` nor `staff`.
+- The comment is a specified tag as defined in the config.
+- The comment is not restricted to `global-moderators`, `staff` or `helper`.
 
 ## RemoveSpam
 | Entry | Value                                                                                                                            |
