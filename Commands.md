@@ -1,15 +1,15 @@
 Last updated for pull request [#665](https://github.com/mojira/arisa-kt/pull/665).
 
-- [$ARISA_ADD_LINKS](#$arisa_add_links)
-- [$ARISA_ADD_VERSION](#$arisa_add_version)
-- [$ARISA_FIX_CAPITALIZATION](#$arisa_fix_capitalization)
-- [$ARISA_FIXED](#$arisa_fixed)
-- [$ARISA_LIST_USER_ACTIVITY](#$arisa_list_user_activity)
-- [$ARISA_PURGE_ATTACHMENT](#$arisa_purge_attachment)
-- [$ARISA_REMOVE_COMMENTS](#$arisa_remove_comments)
-- [$ARISA_REMOVE_CONTENT](#$arisa_remove_content)
-- [$ARISA_REMOVE_LINKS](#$arisa_remove_links)
-- [$ARISA_REOPEN](#$arisa_reopen)
+- [$ARISA_ADD_LINKS](#arisa_add_links)
+- [$ARISA_ADD_VERSION](#arisa_add_version)
+- [$ARISA_FIX_CAPITALIZATION](#arisa_fix_capitalization)
+- [$ARISA_FIXED](#arisa_fixed)
+- [$ARISA_LIST_USER_ACTIVITY](#arisa_list_user_activity)
+- [$ARISA_PURGE_ATTACHMENT](#arisa_purge_attachment)
+- [$ARISA_REMOVE_COMMENTS](#arisa_remove_comments)
+- [$ARISA_REMOVE_CONTENT](#arisa_remove_content)
+- [$ARISA_REMOVE_LINKS](#arisa_remove_links)
+- [$ARISA_REOPEN](#arisa_reopen)
 
 ## $ARISA_ADD_LINKS
 | Entry       | Value                                           |
