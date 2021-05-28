@@ -1,4 +1,1 @@
-Welcome to the arisa-kt documentation!
-
-[Commands](Commands)  
-[Modules](Modules)
+Documentation can be found in the [`docs` folder](https://github.com/mojira/arisa-kt/tree/master/docs).
